@@ -6,6 +6,7 @@ In addition, owners of privately-registered domains who themselves issue sub-dom
 ## The procedure to make changes is as follows:
 
 ****Carefully read about the list format to see how the list rules are defined.****
-1. View the list, find your top-level domain (if present), and then check the rules already there for accuracy.
-1. If there are any additions, removals or amendments to be made, the best thing to do is to create a pull request for our Github repo. These days, you can pretty much do that using Github's GUI without even having to install Git. If that's not possible, then file an issue on Github, ideally with a unified diff attached.
-1. Requests for changes to the PRIVATE section must come from the domain owner. Requests for changes to the ICANN section either need to come from the registry, or come with links to supporting official documentation.
+1. 1. View the list, find your top-level domain (if present), and then check the rules already there for accuracy.
+
+1. 1. If there are any additions, removals or amendments to be made, the best thing to do is to create a pull request for our Github repo. These days, you can pretty much do that using Github's GUI without even having to install Git. If that's not possible, then file an issue on Github, ideally with a unified diff attached.
+1. 1. Requests for changes to the PRIVATE section must come from the domain owner. Requests for changes to the ICANN section either need to come from the registry, or come with links to supporting official documentation.
